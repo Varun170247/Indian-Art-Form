@@ -1,0 +1,323 @@
+/* ==========================================================================
+   PRINT STYLESHEET - ACADEMIC TIMELINE HARDCOPY SUBMISSION
+   Formatted specifically for standard A4 printing and 2-copy hardcopy submission.
+   ========================================================================== */
+
+/* SCREEN ONLY - Hidden student info box on screen */
+.print-academic-header {
+  display: none;
+}
+
+@media print {
+  /* Page Setup */
+  @page {
+    size: A4 portrait;
+    margin: 15mm 12mm 15mm 12mm;
+  }
+
+  *, *::before, *::after {
+    background: transparent !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 10.5pt;
+    line-height: 1.45;
+    background-color: #FFFFFF !important;
+    color: #111111 !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hide Interactive Screen UI Elements */
+  .site-header,
+  .hero-cta-group,
+  .hero-ornament-bg,
+  .pattern-border-top,
+  .timeline-controls-bar,
+  .floating-progress-container,
+  .btn-back-to-top,
+  .modal-overlay,
+  .btn-explore-artifact,
+  .theme-tab-btn,
+  .btn-header-action,
+  .search-wrapper,
+  .filter-tabs-container,
+  .timeline-minimap,
+  .artifact-footer-action,
+  .legacy-quote-banner,
+  .interactive-hint {
+    display: none !important;
+  }
+
+  /* Visible Academic Title Cover / Header */
+  .print-academic-header {
+    display: block !important;
+    border-bottom: 2pt double #333333;
+    padding-bottom: 12pt;
+    margin-bottom: 18pt;
+    text-align: center;
+  }
+
+  .print-header-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4pt;
+  }
+
+  .print-header-subtitle {
+    font-size: 12pt;
+    font-style: italic;
+    margin-bottom: 8pt;
+  }
+
+  .print-meta-table {
+    width: 100%;
+    margin: 8pt auto 0;
+    font-size: 9pt;
+    border-collapse: collapse;
+    border-top: 0.5pt solid #888888;
+    padding-top: 4pt;
+  }
+
+  .print-meta-table td {
+    padding: 3pt 6pt;
+    text-align: left;
+  }
+
+  /* Hero Print Summary */
+  .hero-section {
+    padding: 0 0 12pt 0 !important;
+    text-align: left !important;
+    page-break-after: avoid;
+  }
+
+  .hero-title {
+    font-size: 16pt !important;
+    margin-bottom: 4pt !important;
+  }
+
+  .hero-subtitle {
+    font-size: 11pt !important;
+    margin-bottom: 6pt !important;
+  }
+
+  .hero-description {
+    font-size: 9.5pt !important;
+    margin-bottom: 12pt !important;
+    line-height: 1.4 !important;
+  }
+
+  .hero-stats-row {
+    display: flex !important;
+    gap: 12pt !important;
+    margin-bottom: 12pt !important;
+  }
+
+  .stat-chip {
+    border: 0.5pt solid #888888 !important;
+    padding: 4pt 8pt !important;
+  }
+
+  /* Timeline Layout for Print */
+  .timeline-section {
+    padding: 0 !important;
+  }
+
+  .timeline-main-container {
+    display: block !important;
+  }
+
+  .timeline-main-container::before {
+    display: none !important; /* Hide spine in print */
+  }
+
+  /* Period Milestone Blocks */
+  .period-milestone {
+    padding-left: 0 !important;
+    margin-bottom: 16pt !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border-bottom: 0.75pt solid #999999;
+    padding-bottom: 12pt;
+  }
+
+  .period-marker-badge {
+    position: static !important;
+    display: inline-block !important;
+    width: auto !important;
+    height: auto !important;
+    font-size: 10pt !important;
+    font-weight: bold !important;
+    border: none !important;
+    padding: 0 4pt 0 0 !important;
+  }
+
+  .period-header-card {
+    border: none !important;
+    border-left: 3pt solid #333333 !important;
+    padding: 6pt 8pt !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .period-title {
+    font-size: 12pt !important;
+    font-weight: bold !important;
+    margin: 0 !important;
+  }
+
+  .period-date-range {
+    font-size: 10pt !important;
+    font-weight: bold !important;
+    float: right;
+  }
+
+  .period-vernacular {
+    font-size: 9pt !important;
+    margin-bottom: 4pt !important;
+  }
+
+  .period-description {
+    font-size: 9pt !important;
+    line-height: 1.35 !important;
+    margin-bottom: 6pt !important;
+  }
+
+  .period-milestones-list {
+    margin-top: 4pt !important;
+  }
+
+  .milestone-pill {
+    font-size: 8pt !important;
+    border: 0.5pt solid #CCCCCC !important;
+    padding: 2pt 4pt !important;
+  }
+
+  /* Artifacts Print Layout */
+  .artifacts-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8pt !important;
+  }
+
+  .artifact-card {
+    border: 0.5pt solid #AAAAAA !important;
+    border-radius: 4pt !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .artifact-image-container {
+    height: 110pt !important;
+    border-bottom: 0.5pt solid #CCCCCC !important;
+  }
+
+  .artifact-image {
+    max-height: 110pt !important;
+    object-fit: cover !important;
+  }
+
+  .artifact-card-body {
+    padding: 6pt !important;
+  }
+
+  .artifact-title {
+    font-size: 9.5pt !important;
+    font-weight: bold !important;
+    margin-bottom: 2pt !important;
+  }
+
+  .artifact-location-info {
+    font-size: 8pt !important;
+    margin-bottom: 4pt !important;
+  }
+
+  .artifact-snippet {
+    font-size: 8pt !important;
+    line-height: 1.3 !important;
+    display: block !important;
+    -webkit-line-clamp: unset !important;
+  }
+
+  /* Comparative Section in Print */
+  .comparison-section {
+    padding: 12pt 0 !important;
+    border-top: 1pt solid #444444 !important;
+    page-break-before: always;
+  }
+
+  .section-title {
+    font-size: 14pt !important;
+    text-align: center !important;
+    margin-bottom: 8pt !important;
+  }
+
+  .comparison-theme-card {
+    border: 0.5pt solid #888888 !important;
+    padding: 8pt !important;
+    margin-bottom: 12pt !important;
+  }
+
+  .evolution-progression-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 6pt !important;
+  }
+
+  .evolution-node {
+    border: 0.5pt solid #DDDDDD !important;
+    padding: 6pt !important;
+    font-size: 8.5pt !important;
+  }
+
+  /* Living Legacy & References */
+  .legacy-section {
+    padding: 12pt 0 !important;
+    page-break-inside: avoid;
+  }
+
+  .legacy-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8pt !important;
+    margin: 8pt 0 !important;
+  }
+
+  .legacy-card {
+    border: 0.5pt solid #888888 !important;
+    padding: 6pt !important;
+  }
+
+  .sources-section {
+    padding: 12pt 0 !important;
+    page-break-inside: avoid;
+  }
+
+  .sources-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 6pt !important;
+  }
+
+  .source-category-card {
+    border: 0.5pt solid #AAAAAA !important;
+    padding: 6pt !important;
+  }
+
+  .source-item {
+    font-size: 8pt !important;
+  }
+
+  .site-footer {
+    display: block !important;
+    border-top: 0.5pt solid #666666 !important;
+    padding: 6pt 0 !important;
+    font-size: 8pt !important;
+    text-align: center !important;
+  }
+}

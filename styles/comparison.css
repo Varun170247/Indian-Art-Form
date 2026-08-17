@@ -1,0 +1,165 @@
+/* ==========================================================================
+   ROYAL MUSEUM - WHAT CHANGED ACROSS THE AGES? (COMPARATIVE MATRIX)
+   ========================================================================== */
+
+.comparison-section {
+  padding: 6rem 0;
+  background-color: var(--bg-secondary);
+  border-top: 1px solid var(--border-card);
+  border-bottom: 1px solid var(--border-card);
+  position: relative;
+}
+
+.comparison-container {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Category Tabs */
+.comparison-theme-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 3rem;
+}
+
+.theme-tab-btn {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  padding: 12px 24px;
+  border-radius: var(--radius-full);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  letter-spacing: 0.04em;
+  transition: all var(--transition-fast);
+}
+
+.theme-tab-btn:hover {
+  background: var(--color-gold-subtle);
+  border-color: var(--color-gold);
+  color: var(--color-gold-light);
+}
+
+.theme-tab-btn.active {
+  background: linear-gradient(135deg, var(--color-gold-dark) 0%, var(--color-gold) 100%);
+  color: #0E0B0A;
+  border-color: #FFFFFF;
+  box-shadow: 0 0 20px var(--color-gold-glow);
+  font-weight: 800;
+}
+
+.theme-tab-btn.active svg {
+  color: #0E0B0A;
+}
+
+/* Theme Card */
+.comparison-theme-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-xl);
+  padding: 3rem 3rem 2.5rem;
+  box-shadow: var(--shadow-lg), 0 0 35px rgba(0, 0, 0, 0.5);
+  margin-bottom: 3rem;
+  position: relative;
+  backdrop-filter: blur(14px);
+}
+
+.comparison-theme-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 4rem;
+  right: 4rem;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--color-gold), transparent);
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 0 12px var(--color-gold);
+}
+
+.theme-card-header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.theme-card-title {
+  font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+  font-weight: 900;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.04em;
+}
+
+.theme-card-summary {
+  font-size: 1.15rem;
+  color: var(--color-gold-light);
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.theme-card-description {
+  font-size: 1.02rem;
+  color: var(--text-secondary);
+  max-width: 860px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+/* Evolution Grid */
+.evolution-progression-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.evolution-node {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.6rem;
+  position: relative;
+  transition: all var(--transition-fast);
+}
+
+.evolution-node:hover {
+  background: var(--bg-surface-elevated);
+  border-color: var(--color-gold);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4), 0 0 18px var(--color-gold-subtle);
+}
+
+.node-era-badge {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-gold);
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.node-highlight-title {
+  font-family: var(--font-serif-title);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 0.6rem;
+  line-height: 1.35;
+}
+
+.node-detail-text {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .comparison-theme-card {
+    padding: 2rem 1.5rem;
+  }
+}

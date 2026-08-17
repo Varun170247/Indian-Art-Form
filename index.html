@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Indian Art Through the Ages – An Interactive Timeline with Artifacts</title>
+  <meta name="description" content="Explore 4,500+ years of Indian art heritage through an interactive chronological exhibition pavilion, time scrubber, artifact replicas, audio guide, and academic comparison matrix." />
+  <meta name="keywords" content="Indian Art, Art History, Indus Valley, Mauryan, Gupta Period, Chola Bronze, Khajuraho, Mughal Miniature, Rajput Painting, Bengal School, Modern Indian Art" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/main.css" />
+  <link rel="stylesheet" href="styles/pavilion.css" />
+  <link rel="stylesheet" href="styles/timeline.css" />
+  <link rel="stylesheet" href="styles/modal.css" />
+  <link rel="stylesheet" href="styles/comparison.css" />
+  <link rel="stylesheet" href="styles/print.css" />
+</head>
+<body>
+
+  <!-- Top Decorative Heritage Pattern -->
+  <div class="pattern-border-top" aria-hidden="true"></div>
+
+  <!-- PRINT-ONLY ACADEMIC SUBMISSION HEADER -->
+  <header class="print-academic-header" aria-hidden="true">
+    <div class="print-header-title">Indian Art Through the Ages</div>
+    <div class="print-header-subtitle">An Interactive Chronological Timeline &amp; Masterpiece Artifact Analysis</div>
+    <table class="print-meta-table">
+      <tr>
+        <td><strong>Course / Subject:</strong> History of Indian Art &amp; Architecture</td>
+        <td><strong>Academic Session:</strong> 2025 – 2026</td>
+      </tr>
+      <tr>
+        <td><strong>Assignment:</strong> Interactive Digital Timeline &amp; Portfolio</td>
+        <td><strong>Submission Date:</strong> <span id="print-submission-date">Auto Date</span></td>
+      </tr>
+    </table>
+  </header>
+
+  <!-- STICKY SITE HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand-badge" aria-label="Indian Art Through the Ages Home">
+        <div class="brand-emblem" aria-hidden="true">
+          <!-- Traditional Indian Lotus Emblem SVG -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C12 2 8 7 8 12C8 14.5 9.5 16.5 12 18C14.5 16.5 16 14.5 16 12C16 7 12 2 12 2Z" opacity="0.9"/>
+            <path d="M12 18C7.5 18 4 14.5 4 12C4 9.5 6 7.5 7.5 6.5C7 8.5 7.5 11 9 13C10 14.3 11 15 12 18Z" opacity="0.75"/>
+            <path d="M12 18C16.5 18 20 14.5 20 12C20 9.5 18 7.5 16.5 6.5C17 8.5 16.5 11 15 13C14 14.3 13 15 12 18Z" opacity="0.75"/>
+            <path d="M5 19C7 21 17 21 19 19C15 19.5 9 19.5 5 19Z" fill="var(--color-gold-light)"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">INDIAN ART</span>
+          <span class="brand-subtitle">Through the Ages</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="header-nav" aria-label="Primary Navigation">
+        <a href="#exhibition" class="nav-link">Exhibition</a>
+        <a href="#comparison" class="nav-link">What Changed?</a>
+        <a href="#legacy" class="nav-link">Living Legacy</a>
+        <a href="#sources" class="nav-link">Sources</a>
+      </nav>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <!-- Exhibition Theme Toggle Button -->
+        <button class="btn-theme-toggle" id="btn-theme-toggle" title="Switch Theme" aria-label="Switch Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </button>
+
+        <button class="btn-header-action" id="btn-print-header" title="Print academic hardcopy of the timeline">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          <span>Print Timeline</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <!-- Decorative Background Mandala -->
+      <div class="hero-ornament-bg" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="0.75">
+          <circle cx="100" cy="100" r="90" stroke-dasharray="3,3"/>
+          <circle cx="100" cy="100" r="70"/>
+          <circle cx="100" cy="100" r="50"/>
+          <circle cx="100" cy="100" r="30"/>
+          <polygon points="100,10 120,60 190,100 120,140 100,190 80,140 10,100 80,60"/>
+          <polygon points="100,25 150,75 175,100 150,125 100,175 50,125 25,100 50,75" stroke-dasharray="2,2"/>
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="academic-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9L12 15L21 10.09V17H23V9M5 13.18V17.18L12 21L19 17.18V13.18L12 17L5 13.18Z"/></svg>
+          Interactive Digital Museum Exhibition
+        </div>
+
+        <h1 class="hero-title">INDIAN ART THROUGH THE AGES</h1>
+        <p class="hero-subtitle">“An Interactive Journey Through India’s Artistic Heritage”</p>
+
+        <div class="hero-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <span class="divider-icon">✦</span>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="hero-description">
+          Indian art is an extraordinary visual odyssey spanning over four and a half millennia. From the bronze lost-wax casting of the Indus Valley and the mirror-polished sandstone monoliths of the Mauryas to the sublime classical bronzes of the Cholas, the delicate naturalism of Mughal miniatures, and the bold identity struggles of Modern and Contemporary masters, discover how India’s sacred aesthetics and craft traditions continue to shape global visual culture.
+        </p>
+
+        <!-- Quick Statistics Counter Row -->
+        <div class="hero-stats-row">
+          <div class="stat-chip">
+            <span class="stat-number">10</span>
+            <span class="stat-label">Historical<br/>Epochs</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-number">28+</span>
+            <span class="stat-label">Masterpiece<br/>Artifacts</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-number">4,500+</span>
+            <span class="stat-label">Years of<br/>Heritage</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-number">Audio</span>
+            <span class="stat-label">Curatorial<br/>Voice Guides</span>
+          </div>
+        </div>
+
+        <!-- Hero Action Buttons -->
+        <div class="hero-cta-group">
+          <a href="#exhibition" class="btn-primary-hero">
+            <span>EXPLORE THE EXHIBITION</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+          </a>
+          <button class="btn-secondary-hero" id="btn-print-hero">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+            <span>Print Academic Copy (2 Hardcopies)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXHIBITION SECTION (FEATURING DUAL VIEW MODES & TIME SCRUBBER) -->
+    <section class="timeline-section" id="exhibition">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">Interactive Master Curation</span>
+          <h2 class="section-title">The Digital Exhibition Hall</h2>
+          <p class="section-description">
+            Experience 10 chronological epochs across 4,500+ years. Use the interactive time scrubber, switch between display modes, listen to curatorial voice guides, or inspect artifact iconography.
+          </p>
+        </div>
+
+        <!-- View Mode Switcher -->
+        <div id="view-mode-container">
+          <!-- Injected dynamically via pavilion.js -->
+        </div>
+
+        <!-- VIEW MODE 1: CURATED EXHIBITION PAVILION (DEFAULT) -->
+        <div id="pavilion-view-section">
+          
+          <!-- Interactive Time Scrubber (2500 BCE -> Present) -->
+          <div id="time-scrubber-container">
+            <!-- Injected dynamically via pavilion.js -->
+          </div>
+
+          <!-- Pavilion Stage Target (Cinema-Style Layout) -->
+          <div id="pavilion-stage-target">
+            <!-- Injected dynamically via pavilion.js -->
+          </div>
+
+        </div>
+
+        <!-- VIEW MODE 2: CHRONOLOGICAL TAPESTRY GRID -->
+        <div id="grid-view-section" style="display: none;">
+          
+          <!-- Filter & Search Controls Bar -->
+          <div class="timeline-controls-bar">
+            <div class="controls-top-row">
+              <div class="search-wrapper">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                <input 
+                  type="text" 
+                  id="timeline-search-input" 
+                  class="search-input" 
+                  placeholder="Search artifacts, dynasties, materials (e.g. 'Bronze', 'Nataraja', 'Mughal')..." 
+                  aria-label="Search artifacts and periods"
+                />
+                <button id="search-clear-btn" class="search-clear-btn" title="Clear search">✕</button>
+              </div>
+              <div id="search-results-info" class="search-results-info"></div>
+            </div>
+
+            <!-- Era Category Buttons -->
+            <div class="filter-tabs-container" role="tablist" aria-label="Filter timeline by era">
+              <button class="filter-btn active" data-category="all" role="tab">All Periods</button>
+              <button class="filter-btn" data-category="ancient" role="tab">Ancient (Indus &amp; Maurya)</button>
+              <button class="filter-btn" data-category="classical" role="tab">Classical (Gupta)</button>
+              <button class="filter-btn" data-category="medieval" role="tab">Medieval (Chola &amp; Khajuraho)</button>
+              <button class="filter-btn" data-category="early-modern" role="tab">Early Modern (Mughal &amp; Rajput)</button>
+              <button class="filter-btn" data-category="modern-transition" role="tab">Colonial Transition (Bengal)</button>
+              <button class="filter-btn" data-category="modern" role="tab">Modern</button>
+              <button class="filter-btn" data-category="contemporary" role="tab">Contemporary</button>
+            </div>
+
+            <!-- Minimap -->
+            <div class="timeline-minimap" id="timeline-minimap" aria-label="Quick jump to period">
+              <!-- Injected dynamically via timeline.js -->
+            </div>
+          </div>
+
+          <!-- Main Timeline Milestones Container -->
+          <div class="timeline-main-container" id="timeline-container">
+            <!-- Injected dynamically via timeline.js -->
+          </div>
+
+        </div>
+
+        <!-- VIEW MODE 3: SIDE-BY-SIDE ERA COMPARATOR -->
+        <div id="comparator-view-section" style="display: none;">
+          <div id="comparator-tool-target">
+            <!-- Injected dynamically via pavilion.js -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHAT CHANGED ACROSS THE AGES? - COMPARATIVE MATRIX SECTION -->
+    <section class="comparison-section" id="comparison">
+      <div class="container comparison-container">
+        
+        <div class="section-header">
+          <span class="section-tag">Historical Evolution Matrix</span>
+          <h2 class="section-title">What Changed Across the Ages?</h2>
+          <p class="section-description">
+            Select a dimension below to explore how Indian artistic materials, religious themes, royal patronage systems, and human representations transformed across 4,500+ years.
+          </p>
+        </div>
+
+        <!-- Dimension Switcher Tabs -->
+        <div class="comparison-theme-tabs" id="comparison-tabs">
+          <!-- Injected dynamically via comparison.js -->
+        </div>
+
+        <!-- Comparative Evolution Stage Card -->
+        <div id="comparison-content-target">
+          <!-- Injected dynamically via comparison.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- THE LIVING LEGACY OF INDIAN ART -->
+    <section class="legacy-section" id="legacy">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag" style="color: var(--color-gold-light);">Continuity &amp; Contemporary Resonance</span>
+          <h2 class="section-title">The Living Legacy of Indian Art</h2>
+          <p class="section-description">
+            Ancient Indian aesthetics did not vanish into museum archives. Instead, they remain an active, pulsing life-force animating modern Indian architecture, sustainable design, classical cinema, haute couture, and digital frontiers.
+          </p>
+        </div>
+
+        <!-- 4 Legacy Impact Pillars -->
+        <div class="legacy-grid">
+          
+          <div class="legacy-card">
+            <div class="legacy-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
+            </div>
+            <h3 class="legacy-card-title">Architecture &amp; Sacred Geometry</h3>
+            <p class="legacy-card-text">
+              Vastu Purusha Mandala principles, perforated stone <em>Jalis</em> (lattice screens), and stepwell step geometries directly inspire iconic modern structures such as New Delhi's Lotus Temple, Charles Correa’s Jawahar Kala Kendra in Jaipur, and India’s new Parliament House.
+            </p>
+          </div>
+
+          <div class="legacy-card">
+            <div class="legacy-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="legacy-card-title">Crafts, Textiles &amp; Metallurgy</h3>
+            <p class="legacy-card-text">
+              Generations of traditional <em>Sthapatis</em> in Swamimalai (Tamil Nadu) still practice the exact Harappan and Chola lost-wax bronze casting methods, while hand-block printing (Ajrakh, Bagru) and Ikat weaving preserve thousand-year-old natural dye formulas.
+            </p>
+          </div>
+
+          <div class="legacy-card">
+            <div class="legacy-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+            </div>
+            <h3 class="legacy-card-title">Cinema, Fashion &amp; Visual Media</h3>
+            <p class="legacy-card-text">
+              The dramatic chiaroscuro and mythological realism of Raja Ravi Varma shaped the visual language of Indian cinema (from Dadasaheb Phalke to contemporary epics), while Indian couturiers draw upon Mughal zardozi embroidery and Ajanta color palettes for international runways.
+            </p>
+          </div>
+
+          <div class="legacy-card">
+            <div class="legacy-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="legacy-card-title">Digital Arts &amp; Global Biennales</h3>
+            <p class="legacy-card-text">
+              South Asia’s premier contemporary festival, the Kochi-Muziris Biennale, alongside algorithmic Indian generative artists, synthesizes ancient philosophical concepts like <em>Maya</em> (illusion) and <em>Sunyata</em> (the void) with virtual reality and artificial intelligence.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Concluding Statement Callout -->
+        <div class="legacy-quote-banner">
+          <div class="quote-icon">❝</div>
+          <p class="legacy-quote-text">
+            “Indian art is not merely a record of the past — it is a living tradition that continues to evolve.”
+          </p>
+          <div class="legacy-quote-author">— Concluding Synthesis, Indian Art Heritage Studies</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- REFERENCES / SOURCES SECTION -->
+    <section class="sources-section" id="sources">
+      <div class="container">
+        
+        <div class="section-header">
+          <span class="section-tag">Bibliography &amp; Citations</span>
+          <h2 class="section-title">Academic References &amp; Museum Sources</h2>
+          <p class="section-description">
+            All historical timelines, dates, materials, and iconographic analyses compiled in this exhibition are cross-referenced with reputable state archives, national museums, and peer-reviewed art history publications.
+          </p>
+        </div>
+
+        <div class="sources-grid">
+          
+          <div class="source-category-card">
+            <h3 class="source-category-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 7l11 5 9-4.09V17h2V7L12 2z"/></svg>
+              Institutional &amp; Government Repositories
+            </h3>
+            <ul class="source-list">
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Archaeological Survey of India (ASI):</strong> <a href="https://asi.nic.in" target="_blank" rel="noopener noreferrer">asi.nic.in</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>National Museum, New Delhi:</strong> <a href="https://www.nationalmuseumindia.gov.in" target="_blank" rel="noopener noreferrer">nationalmuseumindia.gov.in</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Ministry of Culture, Govt. of India:</strong> <a href="https://indiaculture.gov.in" target="_blank" rel="noopener noreferrer">indiaculture.gov.in</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>National Gallery of Modern Art (NGMA):</strong> <a href="https://ngmaindia.gov.in" target="_blank" rel="noopener noreferrer">ngmaindia.gov.in</a></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="source-category-card">
+            <h3 class="source-category-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+              Global Museums &amp; UNESCO Archives
+            </h3>
+            <ul class="source-list">
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>UNESCO World Heritage Centre:</strong> <a href="https://whc.unesco.org" target="_blank" rel="noopener noreferrer">whc.unesco.org</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>The Metropolitan Museum of Art (The Met):</strong> <a href="https://www.metmuseum.org" target="_blank" rel="noopener noreferrer">metmuseum.org</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Victoria and Albert Museum, London:</strong> <a href="https://www.vam.ac.uk" target="_blank" rel="noopener noreferrer">vam.ac.uk</a></span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Google Arts &amp; Culture – Indian Art:</strong> <a href="https://artsandculture.google.com" target="_blank" rel="noopener noreferrer">artsandculture.google.com</a></span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="source-category-card">
+            <h3 class="source-category-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM6 4h5v8l-2.5-1.5L6 12V4z"/></svg>
+              Standard Art History Texts
+            </h3>
+            <ul class="source-list">
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Coomaraswamy, Ananda K. <em>History of Indian and Indonesian Art</em>. Dover Publications.</span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Harle, J.C. <em>The Art and Architecture of the Indian Subcontinent</em>. Yale University Press.</span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Mitter, Partha. <em>Indian Art</em> (Oxford History of Art). Oxford University Press.</span>
+              </li>
+              <li class="source-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span>Encyclopaedia Britannica: <em>South Asian Arts &amp; Architecture</em>.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ARTIFACT DEEP-DIVE MODAL / INFORMATION PANEL -->
+  <div class="modal-overlay" id="artifact-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-target">
+    <div class="modal-container">
+      
+      <!-- Modal Navigation Bar -->
+      <div class="modal-header-bar">
+        <div class="modal-nav-group">
+          <button class="btn-modal-nav" id="modal-prev-btn" title="Previous Artifact (Left Arrow)" aria-label="Previous Artifact">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <button class="btn-modal-nav" id="modal-next-btn" title="Next Artifact (Right Arrow)" aria-label="Next Artifact">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <button class="btn-modal-close" id="modal-close-btn" title="Close modal (Escape)" aria-label="Close modal">✕</button>
+      </div>
+
+      <!-- Modal Body (Injected dynamically via modal.js) -->
+      <div class="modal-body" id="modal-content-target">
+        <!-- Content dynamic -->
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FLOATING PROGRESS INDICATOR & BACK TO TOP BUTTON -->
+  <div class="floating-progress-container">
+    <div class="progress-pill">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      <span id="floating-progress-text">Period 1 of 10</span>
+    </div>
+    
+    <button class="btn-back-to-top" id="btn-back-to-top" title="Back to Top" aria-label="Back to Top">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">INDIAN ART THROUGH THE AGES</div>
+      <div class="footer-academic-badge">College Art History Assignment &amp; Digital Exhibition Project</div>
+      <p class="footer-copyright">
+        Designed for academic research, digital curation, and pedagogical study. All artifact rights belong to respective museums and national archives.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Application Script Module -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
